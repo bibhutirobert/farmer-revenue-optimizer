@@ -1,6 +1,20 @@
-# Farmer Revenue Optimizer — Cloud Edition
+# 🌾 Farmer Revenue Optimizer — Cloud Edition
 
 > Help small and medium Indian farmers earn more, spend less — in their own language.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-app-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Languages](https://img.shields.io/badge/UI-English%20%7C%20हिन्दी-138808?style=flat-square)
+![Tests](https://img.shields.io/badge/tests-pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
+
+**Highlights**
+
+- 🛰️ Select a field on a live satellite map, with no address needed
+- 💰 Revenue, net margin and itemised costs based on 2023-24 MSP/FRP for 15 major crops
+- 🌱 13 rule-based intercropping suggestions sourced from ICAR/KVK guidance
+- 📄 Downloadable PDF advisory report, fully bilingual UI
+- 🧱 Clean architecture: a pure-Python `core/` domain layer with no Streamlit dependency, covered by unit tests
 
 ---
 
@@ -34,7 +48,7 @@ Fully bilingual: English + Hindi throughout the UI. Toggle language at any time.
 ## Repo structure
 
 ```
-farmer-revenue-optimizer-cloud/
+farmer-revenue-optimizer/
 ├── app.py                          # Landing page (Streamlit entry point)
 ├── pages/
 │   ├── 1_Land_Selection.py         # Step 1: satellite map + lat/lng capture
@@ -69,8 +83,8 @@ farmer-revenue-optimizer-cloud/
 ## How to run locally
 
 ```bash
-git clone https://github.com/<your-username>/farmer-revenue-optimizer-cloud.git
-cd farmer-revenue-optimizer-cloud
+git clone https://github.com/bibhutirobert/farmer-revenue-optimizer.git
+cd farmer-revenue-optimizer
 
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
@@ -165,3 +179,9 @@ Zero changes to any other file.
 This application provides automated advisory output for informational purposes only.
 Always verify with your local Krishi Vigyan Kendra (KVK) or agriculture extension officer
 before making financial decisions.
+
+---
+
+## Author
+
+Built by **[Bibhuti R Bhushan](https://github.com/bibhutirobert)**, Process Improvement Lead in insurance, building applied AI for real-world operations.
